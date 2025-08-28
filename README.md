@@ -1,4 +1,5 @@
 <div align="center">
+# Sample
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="/docs/logo_tiny_light.svg">
